@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="متجر أزياء - ملابس رجالي وحريمي وكوتشات">
+  <title>URBAN | متجر الأزياء</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topbar">شحن لجميع المحافظات • اطلب بسهولة عبر واتساب</div>
+  <header class="header">
+    <a class="logo" href="#">URBAN<span>.</span></a>
+    <nav class="nav">
+      <a href="#home">الرئيسية</a><a href="#products">تسوق</a><a href="#about">عن المتجر</a><a href="#contact">تواصل معنا</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="بحث">⌕</button>
+      <button class="cart-btn" id="cartOpen">السلة <b id="cartCount">0</b></button>
+      <button class="menu-btn" id="menuToggle" aria-label="القائمة">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow">مجموعتنا الجديدة وصلت</span>
+        <h1>ستايلك يبدأ<br><em>من هنا.</em></h1>
+        <p>اختيارات عصرية من الملابس والكوتشات الرجالي والحريمي. اكتشف القطع اللي تعبر عنك.</p>
+        <a class="primary-btn" href="#products">اكتشف المنتجات <span>←</span></a>
+        <div class="hero-note"><strong>2026</strong><span>NEW SEASON / NEW YOU</span></div>
+      </div>
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=85" alt="مجموعة أزياء عصرية">
+        <div class="image-tag">NEW<br>COLLECTION</div>
+      </div>
+    </section>
+
+    <section class="category-section">
+      <div class="section-heading"><div><span class="eyebrow">اختار ستايلك</span><h2>تسوق حسب القسم</h2></div><span class="muted">اختيارات تناسب كل يوم</span></div>
+      <div class="categories">
+        <button class="category-card" data-category="men"><img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=700&q=80" onerror="this.src='https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=700&q=80'" alt="ملابس رجالي"><span>ملابس رجالي</span><b>تسوق الآن ↙</b></button>
+        <button class="category-card" data-category="women"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=80" alt="ملابس حريمي"><span>ملابس حريمي</span><b>تسوق الآن ↙</b></button>
+        <button class="category-card" data-category="shoes"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=700&q=80" alt="كوتشات"><span>كوتشات رجالي وحريمي</span><b>تسوق الآن ↙</b></button>
+      </div>
+    </section>
+
+    <section class="products-section" id="products">
+      <div class="section-heading"><div><span class="eyebrow">مختارة ليك</span><h2>منتجاتنا</h2></div><div class="filters">
+        <button class="filter active" data-filter="all">الكل</button><button class="filter" data-filter="men">رجالي</button><button class="filter" data-filter="women">حريمي</button><button class="filter" data-filter="shoes">كوتشات</button>
+      </div></div>
+      <div class="search-row" id="searchRow"><input id="searchInput" type="search" placeholder="ابحث عن منتج..."></div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="promo">
+      <div><span class="eyebrow">اختيارات الموسم</span><h2>البس اللي شبهك.<br>وعيش بطريقتك.</h2><p>قطع مختارة بعناية عشان تكمل إطلالتك.</p><a href="#products" class="light-btn">تسوق المجموعة</a></div>
+      <div class="promo-mark">U<span>.</span></div>
+    </section>
+
+    <section class="about" id="about">
+      <span class="eyebrow">URBAN STORE</span><h2>أسلوبك.. حكايتك.</h2>
+      <p>متجر متخصص في الملابس والكوتشات الرجالي والحريمي. بنقدملك اختيارات عصرية وتجربة تسوق سهلة من مكانك.</p>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div><a class="logo footer-logo" href="#">URBAN<span>.</span></a><p>اختار إطلالتك واطلب بسهولة.</p></div>
+    <div><h3>تواصل معنا</h3><p>واتساب: 01000000000</p><p>العنوان: أضف عنوان المحل هنا</p></div>
+    <div><h3>تابعنا</h3><p>Facebook • Instagram • TikTok</p></div>
+    <small>© 2026 URBAN STORE — Demo Website</small>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="drawer-head"><h2>سلة المشتريات</h2><button id="cartClose" class="close-btn">×</button></div>
+    <div id="cartItems" class="cart-items"><p class="empty">السلة فارغة حاليًا.</p></div>
+    <div class="cart-bottom"><div class="total"><span>الإجمالي</span><strong id="cartTotal">0 ج.م</strong></div><button id="checkout" class="primary-btn full">اطلب عبر واتساب</button><small>الدفع والشحن يتم الاتفاق عليهما مع المتجر.</small></div>
+  </aside>
+  <script src="app.js"></script>
+</body>
+</html>
